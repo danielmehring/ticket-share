@@ -1,4 +1,4 @@
-package com.example.qrticketshare
+package de.danielmehring.ticketshare
 
 import io.flutter.embedding.android.FlutterActivity
 

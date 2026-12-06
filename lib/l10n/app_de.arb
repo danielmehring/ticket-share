@@ -1,0 +1,23 @@
+{
+  "@@locale": "de",
+  "save": "Speichern",
+  "scan": "Scannen",
+  "pick": "Auswählen",
+  "replace": "Ersetzen",
+  "imageN": "Bild {index}",
+  "fieldName": "Name",
+  "fieldValidFrom": "Gültig ab",
+  "fieldValidUntil": "Gültig bis",
+  "fieldTicketName": "Ticketname",
+  "fieldTicketType": "Tickettyp",
+  "fieldBottomDisclaimer": "Hinweis unten",
+  "imagePlaceholder": "Bild - {index}",
+  "videoN": "Video {index}",
+  "videoPlaceholder": "Video - {index}",
+  "iconN": "Icon {index}",
+  "iconPlaceholder": "Icon - {index}",
+  "textPlaceholder": "Text - {id}",
+  "bboPassenger": "Mich",
+  "obbValidFrom": "gültig {date}",
+  "obbValidTo": "bis {date}"
+}

@@ -1,0 +1,77 @@
+{
+  "@@locale": "en",
+  "save": "Save",
+  "scan": "Scan",
+  "pick": "Pick",
+  "replace": "Replace",
+  "imageN": "Image {index}",
+  "@imageN": {
+    "description": "Label of an image slot on the edit page.",
+    "placeholders": {
+      "index": {"type": "int"}
+    }
+  },
+  "fieldName": "Name",
+  "fieldValidFrom": "Valid from",
+  "fieldValidUntil": "Valid until",
+  "fieldTicketName": "Ticket name",
+  "fieldTicketType": "Ticket type",
+  "fieldBottomDisclaimer": "Bottom disclaimer",
+  "imagePlaceholder": "Image - {index}",
+  "@imagePlaceholder": {
+    "description": "Shown on the ticket page in place of an image slot that has no image.",
+    "placeholders": {
+      "index": {"type": "int"}
+    }
+  },
+  "videoN": "Video {index}",
+  "@videoN": {
+    "description": "Label of a video slot on the edit page.",
+    "placeholders": {
+      "index": {"type": "int"}
+    }
+  },
+  "videoPlaceholder": "Video - {index}",
+  "@videoPlaceholder": {
+    "description": "Shown on the ticket page in place of a video slot that has no video.",
+    "placeholders": {
+      "index": {"type": "int"}
+    }
+  },
+  "iconN": "Icon {index}",
+  "@iconN": {
+    "description": "Label of an SVG icon slot on the edit page.",
+    "placeholders": {
+      "index": {"type": "int"}
+    }
+  },
+  "iconPlaceholder": "Icon - {index}",
+  "@iconPlaceholder": {
+    "description": "Shown on the ticket page in place of an icon slot that has no icon.",
+    "placeholders": {
+      "index": {"type": "int"}
+    }
+  },
+  "textPlaceholder": "Text - {id}",
+  "@textPlaceholder": {
+    "description": "Shown on the ticket page in place of a text field that has no value.",
+    "placeholders": {
+      "id": {"type": "String"}
+    }
+  },
+  "bboPassenger": "Me",
+  "obbValidFrom": "valid {date}",
+  "@obbValidFrom": {
+    "description": "Start of the validity line on the BBÖ ticket.",
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "obbValidTo": "until {date}",
+  "@obbValidTo": {
+    "description": "End of the validity line on the BBÖ ticket.",
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  }
+}
