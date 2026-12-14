@@ -1,17 +1,4 @@
-# qrticketshare
+# Ticket Share
 
-Flutter app for **iOS and Android** only.
-
-## Run
-
-```sh
-flutter pub get
-flutter run            # pick an iOS simulator or Android emulator/device
-```
-
-## Build
-
-```sh
-flutter build apk      # Android
-flutter build ipa      # iOS (requires Xcode)
-```
+Public transport should be for free. This is an app that might look alike the apps of the
+transportation companies in Germany and its neighboring countries. 
